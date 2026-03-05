@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neural Brain Network</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="canvas-container"></div>
+  
+  <a href="../../index.html" class="back-link">← Back to Gallery</a>
+  
+  <div class="overlay-header">
+    <h1 class="title">Neural Brain Network</h1>
+    <p class="subtitle">Watch neural signals propagate through an interconnected brain network</p>
+  </div>
+
+  <div class="controls-hint">
+    <span>Drag to rotate • Scroll to zoom • Click neurons to inspect</span>
+  </div>
+
+  <div id="info-panel" class="info-panel hidden">
+    <div class="info-header">
+      <h2 id="info-title">Neuron Details</h2>
+      <button id="close-info" class="close-btn">×</button>
+    </div>
+    <div class="info-content">
+      <div class="info-row">
+        <span class="info-label">Neuron ID:</span>
+        <span id="neuron-id" class="info-value">N-001</span>
+      </div>
+      <div class="info-row">
+        <span class="info-label">Type:</span>
+        <span id="neuron-type" class="info-value">Excitatory</span>
+      </div>
+      <div class="info-row">
+        <span class="info-label">Connections:</span>
+        <span id="connection-count" class="info-value">12</span>
+      </div>
+      <div class="info-row">
+        <span class="info-label">Activity:</span>
+        <span id="activity-level" class="info-value">High</span>
+      </div>
+      <div class="info-row">
+        <span class="info-label">Firing Rate:</span>
+        <span id="firing-rate" class="info-value">45 Hz</span>
+      </div>
+      <div class="info-description">
+        <p id="neuron-description">This neuron is actively transmitting signals to connected neurons.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="stats-panel">
+    <div class="stat-item">
+      <span class="stat-label">Active Neurons:</span>
+      <span id="active-neurons" class="stat-value">0</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-label">Signals:</span>
+      <span id="signal-count" class="stat-value">0</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-label">Synapses:</span>
+      <span id="synapse-count" class="stat-value">0</span>
+    </div>
+  </div>
+
+  <div class="legend">
+    <div class="legend-item">
+      <div class="legend-color" style="background: #ff006e;"></div>
+      <span>Excitatory</span>
+    </div>
+    <div class="legend-item">
+      <div class="legend-color" style="background: #00d4ff;"></div>
+      <span>Inhibitory</span>
+    </div>
+    <div class="legend-item">
+      <div class="legend-color" style="background: #ffd700;"></div>
+      <span>Active Signal</span>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

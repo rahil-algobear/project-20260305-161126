@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quantum Atom Explorer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="canvas-container"></div>
+  
+  <a href="../../index.html" class="back-link">← Back to Gallery</a>
+  
+  <div class="overlay-header">
+    <h1 class="title">Quantum Atom Explorer</h1>
+    <p class="subtitle">Interactive 3D visualization of atomic structure and electron probability</p>
+  </div>
+
+  <div class="controls-hint">
+    <span>Drag to rotate • Scroll to zoom • Click shells to select</span>
+  </div>
+
+  <div id="info-panel" class="info-panel hidden">
+    <div class="info-header">
+      <h2 id="info-title">Electron Shell</h2>
+      <button id="close-info" class="close-btn">×</button>
+    </div>
+    <div class="info-content">
+      <div class="info-row">
+        <span class="info-label">Principal Quantum Number (n):</span>
+        <span id="quantum-n" class="info-value">1</span>
+      </div>
+      <div class="info-row">
+        <span class="info-label">Angular Momentum (l):</span>
+        <span id="quantum-l" class="info-value">0</span>
+      </div>
+      <div class="info-row">
+        <span class="info-label">Orbital Type:</span>
+        <span id="orbital-type" class="info-value">s</span>
+      </div>
+      <div class="info-row">
+        <span class="info-label">Max Electrons:</span>
+        <span id="max-electrons" class="info-value">2</span>
+      </div>
+      <div class="info-row">
+        <span class="info-label">Energy Level:</span>
+        <span id="energy-level" class="info-value">-13.6 eV</span>
+      </div>
+      <div class="info-description">
+        <p id="shell-description">The innermost electron shell, closest to the nucleus.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="stats-panel">
+    <div class="stat-item">
+      <span class="stat-label">Electrons:</span>
+      <span id="electron-count" class="stat-value">6</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-label">Shells:</span>
+      <span class="stat-value">3</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-label">Protons:</span>
+      <span class="stat-value">6</span>
+    </div>
+  </div>
+
+  <div class="legend">
+    <div class="legend-item">
+      <div class="legend-color" style="background: #00ffcc;"></div>
+      <span>Shell 1 (K)</span>
+    </div>
+    <div class="legend-item">
+      <div class="legend-color" style="background: #7b2fff;"></div>
+      <span>Shell 2 (L)</span>
+    </div>
+    <div class="legend-item">
+      <div class="legend-color" style="background: #ff006e;"></div>
+      <span>Shell 3 (M)</span>
+    </div>
+  </div>
+
+  <script type="module" src="../../js/main.js"></script>
+</body>
+</html>
